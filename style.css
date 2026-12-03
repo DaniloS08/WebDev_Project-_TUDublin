@@ -14,7 +14,8 @@ body {
 }
 
 body.home-page,
-body.about-page {
+body.about-page,
+body.contact-page {
   background-image:
     linear-gradient(rgba(255, 248, 239, 0.88), rgba(255, 248, 239, 0.88)),
     url("https://static0.cbrimages.com/wordpress/wp-content/uploads/2025/05/demon-slayer-sets-unfortunate-gen-z-record-ahead-of-infinity-castle-anime-release.jpg?w=1600&h=900&fit=crop");
@@ -88,6 +89,69 @@ main section {
 main section h2 {
   margin-top: 0;
   color: #6b3f8c;
+}
+
+.contact-page main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.contact-page main section {
+  width: 100%;
+  max-width: 680px;
+  text-align: left;
+}
+
+.contact-form {
+  display: grid;
+  gap: 8px;
+}
+
+.contact-form label {
+  font-weight: bold;
+}
+
+.contact-form input,
+.contact-form select,
+.contact-form textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 9px;
+  border: 1px solid #9a8ba5;
+  border-radius: 6px;
+  color: #292333;
+  font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form select:focus,
+.contact-form textarea:focus {
+  outline: 3px solid rgba(107, 63, 140, 0.25);
+  border-color: #6b3f8c;
+}
+
+.contact-form button {
+  justify-self: start;
+  margin-top: 8px;
+  padding: 9px 18px;
+  border: 2px solid #6b3f8c;
+  border-radius: 6px;
+  background-color: #6b3f8c;
+  color: #ffffff;
+  font: inherit;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.contact-form button:hover,
+.contact-form button:focus-visible {
+  background-color: #4f2d69;
+}
+
+.form-status {
+  margin: 0;
+  color: #4f2d69;
 }
 
 img {

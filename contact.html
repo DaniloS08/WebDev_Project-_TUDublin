@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact - Anime Garden</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="interactive.js" defer></script>
+</head>
+<body class="contact-page">
+  <header>
+    <h1>Anime Garden</h1>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="about.html">About</a>
+      <a href="contact.html" aria-current="page">Contact</a>
+    </nav>
+  </header>
+  <hr>
+
+  <main>
+    <section>
+      <h2>Contact Us</h2>
+      <p>Have a question or feedback? Send us a message.</p>
+      <form class="contact-form">
+        <label for="contact-name">Full Name</label>
+        <input id="contact-name" name="name" type="text" autocomplete="name" required>
+
+        <label for="contact-email">Email Address</label>
+        <input id="contact-email" name="email" type="email" autocomplete="email" required>
+
+        <label for="contact-phone">Phone Number <span>(optional)</span></label>
+        <input id="contact-phone" name="phone" type="tel" autocomplete="tel">
+
+        <label for="contact-reason">Reason for Inquiry</label>
+        <select id="contact-reason" name="reason" required>
+          <option value="" selected disabled>Select a reason</option>
+          <option value="general">General</option>
+          <option value="feedback">Feedback</option>
+          <option value="technical-support">Technical support</option>
+        </select>
+
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="5" required></textarea>
+
+        <button type="submit">Send Message</button>
+        <p class="form-status" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+  </main>
+
+  <hr>
+  <footer>
+    <p>&copy; 2026 Sofia Martinez</p>
+  </footer>
+</body>
+</html>
